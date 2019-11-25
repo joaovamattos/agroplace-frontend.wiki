@@ -9,3 +9,5 @@ Primeiro escolha o usuário que você deseja adicionar aos contatos, você pode 
 ![Página de mensagens - barra de conversas](https://raw.githubusercontent.com/joaovamattos/agroplace-frontend/master/documentation/add-contatcts/19.png)
 
 ![Página de mensagens - botão de adicionar contato](https://raw.githubusercontent.com/joaovamattos/agroplace-frontend/master/documentation/add-contatcts/22.png)
+
+Após receber a mensagens de "Contato adicionado com sucesso!" está tudo pronto!
